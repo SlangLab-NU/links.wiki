@@ -12,12 +12,7 @@ SpeechT5 is not available in the latest release of Transformers yet, so install 
 `pip install sentencepiece`
 
 ### Examples
-#### TTS
-![image](https://github.com/SlangLab-NU/links/assets/46476720/66873152-6c99-4c6e-a6e1-06a220ed834c)
-#### VC
-![image](https://github.com/SlangLab-NU/links/assets/46476720/49caa903-251d-4f03-8169-6c4048b2b1eb)
-#### ASR
-![image](https://github.com/SlangLab-NU/links/assets/46476720/90505913-40b7-4826-ab67-cb616d859b33)
+ This [Colab Notebook](https://colab.research.google.com/drive/10l_gqfEVdqvnePNwXDoJudvWh3yHRet-#scrollTo=YrxD6A0flmfy) run examples of different scenarios of input sequences for all 3 components of SpeechT5 engine. [credits: HuggingFace SpeechT5 tutorial]
 
 ### Evaluation:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
