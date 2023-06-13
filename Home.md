@@ -14,6 +14,16 @@ SpeechT5 is not available in the latest release of Transformers yet, so install 
 ### Examples
  This [Colab Notebook](https://colab.research.google.com/drive/10l_gqfEVdqvnePNwXDoJudvWh3yHRet-#scrollTo=YrxD6A0flmfy) run examples of different scenarios of input sequences for all 3 components of SpeechT5 engine. [credits: HuggingFace SpeechT5 tutorial]
 
+#### TTS
+![image](https://github.com/SlangLab-NU/links/assets/46476720/60ae5bdb-37ef-4083-8b27-6d1ea99a9622)
+
+#### VC
+![image](https://github.com/SlangLab-NU/links/assets/46476720/78c3c22f-7153-4091-8dcd-2b877585bbdf)
+
+#### ASR
+![image](https://github.com/SlangLab-NU/links/assets/46476720/3a01845f-51d1-4af9-b793-fbfef9f0f3a4)
+
+
 ### Evaluation:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
