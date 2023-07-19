@@ -14,7 +14,7 @@ Once on the discovery cluster you will be in your default home directory. There 
 
 From here we can ensure the proper modules are installed in this directory. To install anaconda, enter ```module load anaconda3/3.7```. To verify the module is in your current directory you can type ```module list``` to display all loaded modules.
 
-Lastly, to create the conda environment enter the command ```conda create -n <env name> python=<specified version> anaconda``` To run modules such as ```transformers``` or ```pytorch``` you will need python version 3.8 or above. 
+Lastly, to create the conda environment enter the command ```conda create python=<specified version> anaconda --prefix/path/to/directory/<env name>``` To run modules such as ```transformers``` or ```pytorch``` you will need python version 3.8 or above. 
 
 ## TBD
 I am unsure if through the cluster there are packages that will be installed automatically, or are dictated by a requirements.txt folder in the directory. Once the command ```conda create -n <env name> python=<specified version> anaconda``` is run, you will be able to see the list of packages that will be installed in the environment. 
