@@ -17,7 +17,7 @@ From here we can ensure the proper modules are installed in this directory. To i
 Lastly, to create the conda environment enter the command ```conda create python=<specified version> anaconda --prefix/path/to/directory/<env name>``` To run modules such as ```transformers``` or ```pytorch``` you will need python version 3.8 or above. 
 
 ## TBD
-I am unsure if through the cluster there are packages that will be installed automatically, or are dictated by a requirements.txt folder in the directory. Once the command ```conda create -n <env name> python=<specified version> anaconda``` is run, you will be able to see the list of packages that will be installed in the environment. 
+I am unsure if through the cluster there are packages that will be installed automatically, or are dictated by a requirements.txt folder in the directory. Once the command ```conda create python=<specified version> anaconda --prefix/path/to/directory/<env name>``` is run, you will be able to see the list of packages that will be installed in the environment. 
 
 # Accessing Your Environment On Open OnDemand
 
