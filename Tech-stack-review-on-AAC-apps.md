@@ -47,7 +47,7 @@ Some available choices of tech stack we can use on AAC apps:
 **Libraries that might be useful**
 - **Speech Recognition**: Speech Recognition model for swift
 - **Speech Synthesis**: AVSpeechSynthesizer
-- **Machine Learning / Deep Learning Support**: core ML and tensorflow lite.
+- **Machine Learning / Deep Learning Support**: core ML, tensorflow lite and pytorch mobile.
 
 CoreML provide methods for on-device model personalization:
 https://developer.apple.com/documentation/coreml/model_customization
@@ -55,6 +55,8 @@ https://developer.apple.com/documentation/coreml/model_customization
 tensorflow Lite on device training:
 https://www.tensorflow.org/lite/examples/on_device_training/overview
 
+pytorch mobile:
+https://pytorch.org/mobile/home/
 
 **Overall Recommendation**
 1. Use react-native for majority of frontend due to availability of developers (TypeScript). Native code integration will be required if on device model fine-tuning is necessary.
