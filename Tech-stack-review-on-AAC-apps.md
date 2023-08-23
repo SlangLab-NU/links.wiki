@@ -1,3 +1,4 @@
+Issue attached : https://github.com/orgs/SlangLab-NU/projects/2/views/1?pane=issue&itemId=36443170
 Some available choices of tech stack we can use on AAC apps:
 ### 1. React Native
 
