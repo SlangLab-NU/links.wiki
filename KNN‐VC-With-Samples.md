@@ -2,9 +2,9 @@
 
 The KNN-VC script is currently accessible on the Polaris server directory ```/home/data1/work/PSST_Training/KNN_voice_conversion.py```. This script is based off of the knn-vc repo found here: https://github.com/bshall/knn-vc
 
-In it's current state, the script has been utilized to perform voice conversion tasks on the PSST dataset. The script operates by finding all utterances for a given phrase, uses one utterance as the source and then is trained with the remaining utterances from other speakers. To run, simply select either the test, train or valid set and choose a phrase (lowercase) that exists within the set.
+In it's current state, the script has been utilized to perform voice conversion tasks on the PSST dataset. The script operates by finding all utterances for a given phrase, uses one utterance as the source and then is trained with the remaining utterances from other speakers. To run, simply enter either the test, train or valid set and choose a phrase (lowercase) that exists within the set on the command line. **NOTE: To run the knn voice conversion script python 3.9 or higher is required**
 
-![image](https://github.com/SlangLab-NU/links/assets/105329387/daec5a82-fb85-4418-a4cd-ca04fb4ced14)
+```python KNN_voice_conversion.py test --utterance-phrase drive```
 
 The audio files with then be saved to ```/home/data1/psst-data-out```
 
