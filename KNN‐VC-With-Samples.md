@@ -6,7 +6,7 @@ In it's current state, the script has been utilized to perform voice conversion 
 
 ```python KNN_voice_conversion.py test --utterance-phrase drive```
 
-The audio files with then be saved to ```/home/data1/psst-data-out```
+The audio files with then be saved to ```/home/data1/psst-data-out/KNN_VC_wav_files/```
 
 Below are some examples of the output for the word 'drive'
 
