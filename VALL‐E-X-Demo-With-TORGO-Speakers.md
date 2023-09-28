@@ -17,7 +17,18 @@ Below are the audio samples produced for each of the four TORGO speakers. Each w
 
 https://github.com/SlangLab-NU/links/assets/105329387/c20500a1-43fc-4252-95bc-7c3a45a26a1b
 
-## VALL-E X Audio For Speaker F01
+### If we provide only half of the original audio (Except in the winter), complete the original phrase
+### Phrase: Except in the winter when the ooze or snow or ice prevents
+
+**Original Source Utterance**
+
+https://github.com/SlangLab-NU/links/assets/105329387/94ebd350-e3a7-46f3-9790-29cac24c7085
+
+**VALL-E X Completing phrase**
+
+https://github.com/SlangLab-NU/links/assets/105329387/b68f9f19-5384-4267-84ad-10f2ae865a75
+
+### VALL-E X Audio For Speaker F01 saying a new phrase
 ### Phrase: Hello. What can I do for you today?
 
 https://github.com/SlangLab-NU/links/assets/105329387/f73bf39c-8a41-460e-992f-5ed179deeb06
@@ -27,7 +38,18 @@ https://github.com/SlangLab-NU/links/assets/105329387/f73bf39c-8a41-460e-992f-5e
 
 https://github.com/SlangLab-NU/links/assets/105329387/bc29d8f0-7d25-46fa-9600-54a24efe1ec5
 
-## VALL-E X Audio For Speaker M01
+## If we provide only half of the original audio (Grandfather likes to be), complete the original phrase
+### Phrase: Except in the winter when the ooze or snow or ice prevents
+
+**Original Source Utterance**
+
+https://github.com/SlangLab-NU/links/assets/105329387/e7c86c8e-d3d3-4f7e-afae-bb4673f5cf33
+
+**VALL-E X Completing phrase**
+
+https://github.com/SlangLab-NU/links/assets/105329387/fa24b051-8cae-4330-8f0c-9825fd663932
+
+## VALL-E X Audio For Speaker M01 Repeating the Original Phrase
 ### Phrase: Grandfather likes to be modern in his language
 
 https://github.com/SlangLab-NU/links/assets/105329387/d3e33ae9-6912-49db-932c-7239ecd9a72a
