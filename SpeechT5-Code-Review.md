@@ -45,7 +45,9 @@ model.load_state_dict(checkpoint['model'])
 ```
 
 
-## Inference Entry point
+## Inference 
+
+### Inference for S2T
 
 Below are code for ASR inference entry point.
 
@@ -97,3 +99,28 @@ DATA_ROOT: This is where your input data for speech recognition is located.
 
 - Line 648-654 `inference_t2s`: defines entry point for inference task, this function takes a list of models and an input sample, extracts source tokens and speaker embeddings from the sample, and performs inference using the first model in the list.
 
+```bash
+  --path ${CHECKPOINT_PATH} \
+  --hubert-label-dir ${LABEL_DIR} \
+  --ctc-weight ${CTC_WEIGHT} \
+  --lm-weight ${LM_WEIGHT} \
+  --lm-path ${LM_PATH} \
+  --max-tokens ${MAX_TOKENS} \
+  --beam ${BEAM} \
+  --scoring wer \
+  --max-len-a 0 \
+  --max-len-b 620 \
+  --sample-rate 16000
+```
+
+- these lines uses a pretrained model checkpoint, label data, CTC loss weight, language model weight, language model file, and a maximum token limit, beam search, scoring metric (WER), and parameters for controlling sequence length and audio sample rate for S2T task.
+
+
+## Model for S2T
+
+### Loss setting
+![image](https://github.com/SlangLab-NU/links/assets/70824612/7d2d6db6-438d-46db-9efc-4b5c921a9416)
+
+Loss is defined in
+- in `criterion/speechT5criterions`,
+![image](https://github.com/SlangLab-NU/links/assets/70824612/4cd8acf4-1104-4fc5-b5cb-150612b74278)
