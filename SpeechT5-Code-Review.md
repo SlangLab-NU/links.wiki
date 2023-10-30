@@ -1,4 +1,4 @@
-# SpeechT5 
+# SpeechT5 Reviews for ASR Inference
 
 ## Prerequisites
 
@@ -81,14 +81,19 @@ fairseq-generate ${DATA_ROOT} \
   --sample-rate 16000
 ```
 
-CHECKPOINT_PATH: Path to the loaded model checkpoint.
-DATA_ROOT: Root directory where your inference data is stored.
-SUBSET: The specific data subset you want to perform inference on.
-BPE_TOKENIZER: The tokenizer used for preprocessing input.
-LABEL_DIR: The directory containing labels or transcriptions for the inference data.
-USER_DIR: User-defined directory for custom code or extensions (if any).
-BEAM: Beam width for beam search decoding.
-MAX_TOKENS: Maximum number of tokens in the generated output.
-CTC_WEIGHT: Weight for the CTC (Connectionist Temporal Classification) component.
-LM_WEIGHT: Weight for the language model component.
-LM_PATH: Path to the language model if used.
+fairseq is used for model training and inference, it takes a pre-trained model and uses it to generate predictions for a given input.
+
+DATA_ROOT: This is where your input data for speech recognition is located.
+
+`/task/speechT5.py`
+
+`task speecht5`, `t5-task s2t`: s2t task is called in `/tasks/speecht5.py` file
+
+![image](https://github.com/SlangLab-NU/links/assets/70824612/a5dc1a5d-ccf3-49c7-8e24-2cb860c6cb1d)
+
+- Line 344-364 uses the TextToSpeechDataset class to create datasets based on the provided manifest files, which contain information about the text and labels. Text is tokenized using the Byte-Pair Encoding (BPE) tokenizer.
+
+![image](https://github.com/SlangLab-NU/links/assets/70824612/cba86515-abc6-4e13-997a-9c85fd012a77)
+
+- Line 648-654 `inference_t2s`: defines entry point for inference task, this function takes a list of models and an input sample, extracts source tokens and speaker embeddings from the sample, and performs inference using the first model in the list.
+
