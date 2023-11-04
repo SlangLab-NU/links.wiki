@@ -10,11 +10,10 @@ git submodule update --init SpeechT5/fairseq
 ```
 
 ```bash
-
 cd SpeechT5/
-Install required Python packages:
 ```
 
+Install required Python packages:
 ```bash
 pip install --editable fairseq/
 pip install espnet
@@ -83,21 +82,19 @@ fairseq-generate ${DATA_ROOT} \
   --sample-rate 16000
 ```
 
-fairseq is used for model training and inference, it takes a pre-trained model and uses it to generate predictions for a given input.
+- fairseq is used for model training and inference, it takes a pre-trained model and uses it to generate predictions for a given input.
 
-DATA_ROOT: This is where your input data for speech recognition is located.
+- DATA_ROOT: This is where input data for speech recognition is located.
 
-`/task/speechT5.py`
-
-`task speecht5`, `t5-task s2t`: s2t task is called in `/tasks/speecht5.py` file
+- in `/task/speechT5.py`,`task speecht5`, `t5-task s2t`: s2t task is called 
 
 ![image](https://github.com/SlangLab-NU/links/assets/70824612/a5dc1a5d-ccf3-49c7-8e24-2cb860c6cb1d)
 
-- Line 344-364 uses the TextToSpeechDataset class to create datasets based on the provided manifest files, which contain information about the text and labels. Text is tokenized using the Byte-Pair Encoding (BPE) tokenizer.
+- in `/task/speechT5.py`, Line 344-364 uses the TextToSpeechDataset class to create datasets based on the provided manifest files, which contain information about the text and labels. Text is tokenized using the Byte-Pair Encoding (BPE) tokenizer.
 
 ![image](https://github.com/SlangLab-NU/links/assets/70824612/cba86515-abc6-4e13-997a-9c85fd012a77)
 
-- Line 648-654 `inference_t2s`: defines entry point for inference task, this function takes a list of models and an input sample, extracts source tokens and speaker embeddings from the sample, and performs inference using the first model in the list.
+- in `/task/speechT5.py`, Line 648-654 `inference_t2s`: defines entry point for inference task, this function takes a list of models and an input sample, extracts source tokens and speaker embeddings from the sample, and performs inference using the first model in the list.
 
 ```bash
   --path ${CHECKPOINT_PATH} \
@@ -116,11 +113,20 @@ DATA_ROOT: This is where your input data for speech recognition is located.
 - these lines uses a pretrained model checkpoint, label data, CTC loss weight, language model weight, language model file, and a maximum token limit, beam search, scoring metric (WER), and parameters for controlling sequence length and audio sample rate for S2T task.
 
 
-## Model for S2T
+## Model for S2T(Automatic Speech Recognition)
 
-### Loss setting
-![image](https://github.com/SlangLab-NU/links/assets/70824612/7d2d6db6-438d-46db-9efc-4b5c921a9416)
+### Loss
 
-Loss is defined in
-- in `criterion/speechT5criterions`,
+- Model Loss is set in `criterion/speechT5criterions` line 135-215
+
 ![image](https://github.com/SlangLab-NU/links/assets/70824612/4cd8acf4-1104-4fc5-b5cb-150612b74278)
+
+
+
+
+
+## Reference
+
+https://github.com/microsoft/SpeechT5/tree/main/SpeechT5
+
+https://github.com/facebookresearch/fairseq
