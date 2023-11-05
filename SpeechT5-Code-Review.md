@@ -117,11 +117,31 @@ fairseq-generate ${DATA_ROOT} \
 
 ### Loss
 
-- Model Loss is set in `criterion/speechT5criterions` line 135-215
+- Model Loss is set in `criterion/speechT5criterions` line 136-215. It calculates and logs various metrics related to the model's performance, including loss, accuracy, and error rates.
+![image](https://github.com/SlangLab-NU/links/assets/70824612/0a1fba68-baa2-4772-a9ca-d98c9f88c55c)
 
-![image](https://github.com/SlangLab-NU/links/assets/70824612/4cd8acf4-1104-4fc5-b5cb-150612b74278)
+- In `speech_to_text_loss.py` defines and implements the loss function for training and evaluating a Speech-to-Text model
+
+### speech_encoder_prenet
+
+- For SpeechT5, just like in wav2vec 2.0, the speech-encoder pre-net is a part of the model that takes the raw audio as input. Its main job is to process and downsample raw audio. This downsampling results in a sequence of information representing the speech utterance, which can be thought of as a set of features (h1, h2, etc.) that capture the important characteristics of the spoken words.
 
 
+### transformer_layer
+- The TransformerSentenceEncoderLayer is an implementation of a transformer encoder layer used in pre-trained models. It includes multi-head self-attention and feedforward neural network (FFN) layers. The TransformerDecoderLayer is a decoder layer block used in the model, which also includes multi-head self-attention and FFN layers.
+
+
+### text_decoder_prenet
+- It defines a TextDecoderPrenet class, it transforms a token index into an embedding vector. 
+
+- In line 84-124, the forward method is used to process input text tokens by embedding them, adding positional encodings, and applying optional noise and normalization. 
+
+
+### text_decoder_postnet
+
+- The post-net transforms the hidden state into the probability distribution of tokens, normalized by the softmax function.
+
+- In line 40-46, this transformation is performed by the output_layer function, which include an adaptive softmax layer. The class also roject the hidden states back to the size of the vocabulary and can handle scenarios where input and output embeddings are shared or when an adaptive softmax is used.
 
 
 
