@@ -28,6 +28,7 @@ Below is an image containing the proper inputs
       --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
       --base-lr 0.05 --warmup-steps 200 --average-period 0 \
       --num-epochs 20 --start-epoch 1 --start-batch 0 --accumulate-grad-steps 4 \
-      --exp-dir ${exp_dir}```
+      --exp-dir ${exp_dir}
+```
 
 ![image](https://github.com/SlangLab-NU/links/assets/105329387/2f05e4a4-d601-46b4-b253-f092b75a2cc4)
