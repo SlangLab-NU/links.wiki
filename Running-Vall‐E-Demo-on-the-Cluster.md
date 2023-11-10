@@ -16,7 +16,7 @@ Singularity> ```cd vallE/vall-e/egs/libritts/```
 
 5) Set the exp directory
 
-Singularity> ```exp_dir=/mnl/egs/libritts```
+Singularity> ```exp_dir=/mnt/egs/libritts```
 
 Below is an image containing the proper inputs 
 
