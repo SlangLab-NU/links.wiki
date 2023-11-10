@@ -22,7 +22,8 @@ Below is an image containing the proper inputs
 
 6) Run the training script
 
-```python3 bin/trainer.py --max-duration 80 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 1 \
+```
+python3 bin/trainer.py --max-duration 80 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 1 \
       --num-buckets 6 --dtype "bfloat16" --save-every-n 10000 --valid-interval 20000 \
       --model-name valle --share-embedding true --norm-first true --add-prenet false \
       --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
