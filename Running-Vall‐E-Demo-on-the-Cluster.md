@@ -8,6 +8,8 @@
 
 3) Run the following singularity command to bind our vall-E script and our tokenized data folder from polaris to the container
 
+```cd /work/van-speech-nlp/```
+
 ```singularity run --nv --bind vallE/vall-e:/mnt --bind vallE/vall-e/egs/libritts/data/tokenized:/workspace/vall-e/egs/libritts/data/tokenized valle_container/valle.sif /bin/bash```
 
 4) Once in singularity we can cd into the same libritts folder we would use normally on the cluster:
