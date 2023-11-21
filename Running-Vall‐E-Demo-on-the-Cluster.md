@@ -22,6 +22,8 @@ Singularity> ```exp_dir=/mnt/egs/libritts```
 
 Below is an image containing the proper inputs 
 
+![image](https://github.com/SlangLab-NU/links/assets/105329387/2f05e4a4-d601-46b4-b253-f092b75a2cc4)
+
 6) Run the training script 
 
 If this is the first instance of running the training script:
@@ -38,4 +40,5 @@ python3 bin/trainer.py --max-duration 80 --filter-min-duration 0.5 --filter-max-
 
 If the script has run, but has not finished training first check the directory to see what checkpoints have been saved. If the first epoch has not finished running, you will see checkpoint files like ```checkpoint-{batch number}.pt```. To continue from that checkpoint update ```--start-batch {batch number}```.  If you are past the first epoch of training you will see a checkpoint file ```epoch-1.pt```, update ```--start-epoch {epoch number + 1}```. 
 
-![image](https://github.com/SlangLab-NU/links/assets/105329387/2f05e4a4-d601-46b4-b253-f092b75a2cc4)
+![image](https://github.com/SlangLab-NU/links/assets/105329387/16f888d5-8b36-4b2b-8518-9208fd2d459c)
+
