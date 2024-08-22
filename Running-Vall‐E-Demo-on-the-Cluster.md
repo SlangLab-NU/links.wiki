@@ -31,14 +31,7 @@ UPDATE FOR UASPEECH
 
 ```cp ${exp_dir}/best-valid-loss.pt ${exp_dir}/epoch-2.pt  # --start-epoch 3=2+1```
 
-```/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 2 \
-      --num-buckets 6 --dtype "float32" --save-every-n 10000 --valid-interval 20000 \
-      --model-name valle --share-embedding true --norm-first true --add-prenet false \
-      --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
-      --base-lr 0.05 --warmup-steps 200 --average-period 0 \
-      --num-epochs 40 --start-epoch 3 --start-batch 0 --accumulate-grad-steps 4 \
-      --exp-dir ${exp_dir}
-```
+```/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 2 --num-buckets 6 --dtype "float32" --save-every-n 1000 --valnterval 2000 --model-name valle --share-embedding true --norm-first true --add-prenet false --decoder-dim 1024 --nhead 16 --num-decoder-layers 8 --prefix-mode 0 --base-lr 0.005 --warmup-steps 200 --average-period 0 --num-epochs 60 --start-epoch 3 --start-batch 0 --accumulate-grad-steps 4 --exp-dir ${exp_dir}```
 
 1) Setup the srun 
 
