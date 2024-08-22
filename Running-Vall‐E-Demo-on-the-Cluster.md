@@ -1,3 +1,43 @@
+UPDATE FOR UASPEECH
+1) Setup the srun
+
+```srun --constraint=ib --partition=gpu --nodes=1 --gres=gpu:t4:1 --mem=15G --cpus-per-task=8 --time=08:00:00 --pty /bin/bash```
+
+2) Load singularity version 3.10.3
+
+```module load singularity/3.10.3```
+
+3) Load singularity image
+
+```singularity_image=/work/van-speech-nlp/valle_container/valle.3.sif```
+
+4) Bind container to new VallE working dir (cleanenv can be added if pathing errors occur)
+
+```singularity run --nv  --bind /work/van-speech-nlp/vallE/VallE:/workspace/vall-e  --cleanenv $singularity_image /bin/bash```
+
+5) Change directory
+
+```cd /workspace/vall-e/egs/uaspeech/```
+
+6) Set exp_dir
+
+```exp_dir=some_folder_name```
+
+7) Run AR training
+
+```/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 1 --num-buckets 6 --dtype "float16" --save-every-n 1000 --valid-interval 2000 --model-name valle --share-embedding true --norm-first true --add-prenet false --decoder-dim 1024 --nhead 16 --num-decoder-layers 8 --prefix-mode 0 --base-lr 0.0005 --warmup-steps 200 --average-period 0 --num-epochs 40 --start-epoch 1 --start-batch 0 --accumulate-grad-steps 4 --exp-dir ${exp_dir}```
+
+8) Run NAR training
+
+```cp ${exp_dir}/best-valid-loss.pt ${exp_dir}/epoch-2.pt  # --start-epoch 3=2+1
+/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 2 \
+      --num-buckets 6 --dtype "float32" --save-every-n 10000 --valid-interval 20000 \
+      --model-name valle --share-embedding true --norm-first true --add-prenet false \
+      --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
+      --base-lr 0.05 --warmup-steps 200 --average-period 0 \
+      --num-epochs 40 --start-epoch 3 --start-batch 0 --accumulate-grad-steps 4 \
+      --exp-dir ${exp_dir}```
+
 1) Setup the srun 
 
 ```srun --constraint=ib --partition=gpu --nodes=1 --gres=gpu:t4:1 --mem=15G --cpus-per-task=8 --time=08:00:00 --pty /bin/bash```
