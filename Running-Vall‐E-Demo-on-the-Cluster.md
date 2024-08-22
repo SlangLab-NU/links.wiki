@@ -1,7 +1,7 @@
 UPDATE FOR UASPEECH
 1) Setup the srun
 
-```srun --constraint=ib --partition=gpu --nodes=1 --gres=gpu:t4:1 --mem=15G --cpus-per-task=8 --time=08:00:00 --pty /bin/bash```
+```srun --constraint=ib --partition=gpu --nodes=1 --gres=gpu:v100-sxm2 --mem=15G --cpus-per-task=8 --time=08:00:00 --pty /bin/bash```
 
 2) Load singularity version 3.10.3
 
