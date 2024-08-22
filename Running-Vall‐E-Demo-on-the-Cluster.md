@@ -37,7 +37,8 @@ UPDATE FOR UASPEECH
       --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
       --base-lr 0.05 --warmup-steps 200 --average-period 0 \
       --num-epochs 40 --start-epoch 3 --start-batch 0 --accumulate-grad-steps 4 \
-      --exp-dir ${exp_dir}```
+      --exp-dir ${exp_dir}
+```
 
 1) Setup the srun 
 
