@@ -29,8 +29,9 @@ UPDATE FOR UASPEECH
 
 8) Run NAR training
 
-```cp ${exp_dir}/best-valid-loss.pt ${exp_dir}/epoch-2.pt  # --start-epoch 3=2+1
-/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 2 \
+```cp ${exp_dir}/best-valid-loss.pt ${exp_dir}/epoch-2.pt  # --start-epoch 3=2+1```
+
+```/opt/conda/bin/python3 bin/trainer.py --max-duration 40 --filter-min-duration 0.5 --filter-max-duration 14 --train-stage 2 \
       --num-buckets 6 --dtype "float32" --save-every-n 10000 --valid-interval 20000 \
       --model-name valle --share-embedding true --norm-first true --add-prenet false \
       --decoder-dim 1024 --nhead 16 --num-decoder-layers 12 --prefix-mode 1 \
