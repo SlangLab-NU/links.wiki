@@ -1,8 +1,13 @@
 # Why Running VSCode on Research Computing Cluster
-- Compared to Jupyterlab notebook on Cluster used for jupyter notebook and explornary analysis, VSCode Application provides better interface for Python Script, which can used for debugging and useful for machine learning open source project such as VaLLE.
+Using VSCode on a research computing cluster offers a superior interface for working with Python scripts compared to JupyterLab notebooks, especially for tasks beyond exploratory analysis. VSCode excels in debugging and is well-suited for working on complex machine learning projects like Speech T5 and VaLLE.
 
-# How to Start
-- Open to https://ood.discovery.neu.edu/pun/sys/dashboard. Click `My Interactive Sessions` on top panel.
+VSCode is run on the cluster via Singularity. In the VSCode terminal, you can type bash to exit the Singularity environment and return to the bash terminal. Keep in mind that the code executed in the VSCode terminal might not behave identically in the cluster environment due to differences in virtual environments. If you encounter issues related to the environment, don’t hesitate to contact the research cluster support staff.
+
+Note: One known drawback is that you’ll need to manually reopen files each time you start VSCode.
+
+# Start a VSCode Session
+- Open to https://ood.discovery.neu.edu/pun/sys/dashboard. 
+- Click `My Interactive Sessions` on top panel.
 ![image](https://github.com/user-attachments/assets/c4b41c86-d95b-4d55-b3d5-6d1664933284)
 
 - In the server panel on bottom left, choose VSCode Server
@@ -14,12 +19,62 @@ An example setup in below.
 
 - Wait for the session to start, enter the password you entered.
 
-# Download the VSCode Plugin
-- VSCode is a powerful IDE, different plugins can be installed to work with Python Script. Click the extension panel inside VSCode and install the extensions.The recommended Plugins are below.
-![image](https://github.com/user-attachments/assets/99af4b63-d05a-4831-9c42-577949bc298a)
+# Download VSCode Plugin
+- VSCode is a powerful IDE, different plugins can be installed to work with Python Script. Click the extension panel inside VSCode and install the extensions.The recommended plugins are below. Python and Python Debugger are needed for setup a VSCode Debugger.
+
+![image](https://github.com/user-attachments/assets/9fff9a7a-9df7-4511-a959-0d83e30829b6)
 
 
-# Start the Debug the Source Code
+
+# Debugging with Debugpy
 - In this example, we use SLAM-LLM as an code example for Debugging https://github.com/X-LANCE/SLAM-LLM.
 
-- Create a bash script for Debugging
+- Create a bash script for Debugging, Using bash script e.g. test.sh to pass in argument for your project, and activate your conda environment/virtual environment on Cluster if needed. An example bash script for debugging finetune_asr.py
+```
+source activate /work/van-speech-nlp/jindaznb/slamenv/
+
+python -m debugpy --listen 5678 --wait-for-client finetune_asr.py \
+    --config-path "conf" \
+    --config-name "prompt.yaml" 
+```
+
+- Notice that python -m debugpy --listen 5678 --wait-for-client $code_dir/finetune_asr.py is using Debugpy python module
+- Add a breakpoint in your source code, where you want to jump into that line of code
+- on VSCode commandline, run  
+`chomod +x test.sh`
+`./test.sh`
+- Then VSCode will listen at PORT 5678, our next step is to attach a debugger to PORT 5678
+
+
+# Attach a Debugger to the PORT
+- Once you have the breakpoint and run the debugging script, Click the Run or Debug on top right corner
+![image](https://github.com/user-attachments/assets/31cd432b-1b79-4e9f-9e69-d9d080db282a)
+
+- Choose Python Debugger: Debug with launch.json
+- Click add configuration
+- In the launch.json file, paste the following code into launch.json. (If you need to go into third party code, replace "justMyCode": false)
+
+```
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "debugpy: Python: Attach 5678",
+      "type": "debugpy",
+      "request": "attach",
+      "connect": {
+          "host": "localhost",
+          "port": 5678
+      },
+      "justMyCode": true
+    }
+  ],
+  
+}
+``` 
+
+- save the configuration file
+- Choose Python Debugger: Debug with launch.json, then choose debugpy: Python: Attach 5678
+- A debugger will be attached to your current running code
+
+![image](https://github.com/user-attachments/assets/da94398f-5386-4e40-aa6c-819cbd7c2892)
