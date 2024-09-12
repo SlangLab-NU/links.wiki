@@ -8,13 +8,16 @@ Note: One known drawback is that you’ll need to manually reopen files each tim
 # Start a VSCode Session
 - Open to https://ood.discovery.neu.edu/pun/sys/dashboard. 
 - Click `My Interactive Sessions` on top panel.
+
 ![image](https://github.com/user-attachments/assets/c4b41c86-d95b-4d55-b3d5-6d1664933284)
 
 - In the server panel on bottom left, choose VSCode Server
+
 ![image](https://github.com/user-attachments/assets/78c62141-e73d-46d7-bcdb-9f4179d168e1)
 
 - In the opened session, select vscode 1.80.2(newest version might have GPU error sometimes can't detection GPU). Enter a random password, e.g. 1. Choose GPU partition if needed, choose a working GPU (e.g. v100-sxm2).
 An example setup in below.
+
 ![image](https://github.com/user-attachments/assets/09827f0c-c485-40b5-8680-2e2d9bec979a)
 
 - Wait for the session to start, enter the password you entered.
