@@ -9,10 +9,12 @@
 - Install Simple Mass downloader plugin in Firefox
 
 - Change the firefox download setting to the folder you want to locate (home directory have quota limiation), make sure to preserve the folder structure of dataset
+
 ![image](https://github.com/user-attachments/assets/f4d4e816-1744-45ed-8b68-6794e810a961)
 
 
 - To download Media, Click Load Page Links, wait for all files to be rendered, sort by mp4 and click download all
+
 ![image](https://github.com/user-attachments/assets/0fe8ad37-bfdb-4325-b13a-f88073d38192)
 
 
