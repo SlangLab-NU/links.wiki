@@ -1,3 +1,11 @@
+# Intro to Research Cluster
+
+Documentation: https://rc-docs.northeastern.edu/en/latest/ 
+
+Start a Session: https://rc-docs.northeastern.edu/en/latest/welcome/services/training.html
+
+GPUs: https://rc-docs.northeastern.edu/en/latest/gpus/gpuoverview.html
+
 # Why Running VSCode on Research Computing Cluster
 Using VSCode on a research computing cluster offers a superior interface for working with Python scripts compared to JupyterLab notebooks, especially for tasks beyond exploratory analysis. VSCode excels in debugging and is well-suited for working on complex machine learning projects like Speech T5 and VaLLE.
 
@@ -15,7 +23,7 @@ Note: One known drawback is that you’ll need to manually reopen files each tim
 
 ![image](https://github.com/user-attachments/assets/78c62141-e73d-46d7-bcdb-9f4179d168e1)
 
-- In the opened session, select vscode 1.80.2(newest version might have GPU error sometimes can't detection GPU). Enter a random password, e.g. 1. Choose GPU partition if needed, choose a working GPU (e.g. v100-sxm2).
+- In the opened session, select vscode 1.80.2(newest version might have GPU error sometimes can't detection GPU). Enter a random password, e.g. 1. Choose GPU partition if needed, choose a working GPU (e.g. t4).
 An example setup in below.
 
 ![image](https://github.com/user-attachments/assets/09827f0c-c485-40b5-8680-2e2d9bec979a)
@@ -45,6 +53,7 @@ python -m debugpy --listen 5678 --wait-for-client finetune_asr.py \
 - Add a breakpoint in your source code, where you want to jump into that line of code
 - on VSCode commandline, run  
 `chomod +x test.sh`
+
 `./test.sh`
 - Then VSCode will listen at PORT 5678, our next step is to attach a debugger to PORT 5678
 
