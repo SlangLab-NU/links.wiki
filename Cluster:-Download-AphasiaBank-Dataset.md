@@ -1,10 +1,12 @@
-- Go to  https://aphasia.talkbank.org/access/
+
+
+- Open XFCE session at Cluster: https://ood.discovery.neu.edu/pun/sys/dashboard/batch_connect/sessions 
+
+- Open Firefox inside XFCE Session
+
+- Inside Firefix in XFCE Session, Go to  https://aphasia.talkbank.org/access/
 
 - Login to Aphasiabank credentials as required
-
-- Open XFCE session at https://ood.discovery.neu.edu/pun/sys/dashboard/batch_connect/sessions 
-
-- Open Firefox inside XFCE session
 
 - Install Simple Mass downloader plugin in Firefox
 
@@ -19,5 +21,13 @@ https://addons.mozilla.org/en-CA/firefox/addon/simple-mass-downloader/
 
 ![image](https://github.com/user-attachments/assets/0fe8ad37-bfdb-4325-b13a-f88073d38192)
 
+
+# More References 
+
+Cluster Docs: https://rc-docs.northeastern.edu/en/latest/
+
+Running Jobs: https://rc-docs.northeastern.edu/en/latest/runningjobs/index.html
+
+Data Storage Options: https://rc-docs.northeastern.edu/en/latest/datamanagement/discovery_storage.html
 
 
