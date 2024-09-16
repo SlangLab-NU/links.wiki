@@ -8,7 +8,9 @@
 
 - Install Simple Mass downloader plugin in Firefox
 
-- Change the firefox download setting to the folder you want to locate (home directory have quota limiation), make sure to preserve the folder structure of dataset
+https://addons.mozilla.org/en-CA/firefox/addon/simple-mass-downloader/
+
+- Change the firefox download setting to the folder you want to locate (home directory have quota limiation, use /scratch or /work if you have access), make sure to preserve the folder structure of dataset
 
 ![image](https://github.com/user-attachments/assets/f4d4e816-1744-45ed-8b68-6794e810a961)
 
