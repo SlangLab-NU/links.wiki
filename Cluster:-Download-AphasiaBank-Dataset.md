@@ -4,7 +4,7 @@
 
 - Open XFCE session at https://ood.discovery.neu.edu/pun/sys/dashboard/batch_connect/sessions 
 
-- Open Firefox
+- Open Firefox inside XFCE session
 
 - Install Simple Mass downloader plugin in Firefox
 
