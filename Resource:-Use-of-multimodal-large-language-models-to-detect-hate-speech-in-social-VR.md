@@ -8,6 +8,11 @@
 
 - GPUs: https://rc-docs.northeastern.edu/en/latest/gpus/gpuoverview.html
 
+# Introduction to ML
+
+- Introuction to ML: https://d2l.ai/chapter_introduction/index.html
+
+- Introduction to multimodal: https://huyenchip.com/2023/10/10/multimodal.html
 
 # VRChat
 - Resource Links for VRChat Repo: https://docs.google.com/document/d/1k1yNKU6u1bAe2Az9OJ5zlfgjlV3mnKU0ARBdX0dHdO8/edit#heading=h.ytgpylfl8lx1
