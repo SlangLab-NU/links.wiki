@@ -1,0 +1,27 @@
+# Intro to Cluster
+
+- Get Access: https://rc-docs.northeastern.edu/en/latest/classroom/class_use.html#how-do-i-get-my-class-access-to-the-cluster
+
+- Documentation: https://rc-docs.northeastern.edu/en/latest/ 
+
+- Start a Session: https://rc-docs.northeastern.edu/en/latest/welcome/services/training.html
+
+- GPUs: https://rc-docs.northeastern.edu/en/latest/gpus/gpuoverview.html
+
+
+# Hypo2Trans
+- Hypo2Trans Paper: https://arxiv.org/pdf/2309.15701
+
+- Hypo2Trans Dataset: https://huggingface.co/datasets/PeacefulData/HyPoradise-v0, https://huggingface.co/datasets/PeacefulData/HyPoradise-v1-GigaSpeech
+
+- Hypo2Trans Code: https://github.com/Hypotheses-Paradise/Hypo2Trans
+
+- Dataset Generation on Custom Dataset: https://github.com/Hypotheses-Paradise/Hypo2Trans/tree/main/generate_data
+
+
+# Whispering Llama
+- N Best List is used for LLM correction
+
+- https://github.com/Srijith-rkr/Whispering-LLaMA
+
+![image](https://github.com/user-attachments/assets/c4ed8971-0f9b-4c9d-9c3f-7497145eb805)
