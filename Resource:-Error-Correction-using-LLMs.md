@@ -8,6 +8,7 @@
 
 - GPUs: https://rc-docs.northeastern.edu/en/latest/gpus/gpuoverview.html
 
+- Start a VSCode Session: https://github.com/SlangLab-NU/links/wiki/Cluster:-Running--and-Debugging-withVSCode
 
 # Hypo2Trans
 - Hypo2Trans Paper: https://arxiv.org/pdf/2309.15701
