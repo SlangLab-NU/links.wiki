@@ -8,6 +8,8 @@
 
 - GPUs: https://rc-docs.northeastern.edu/en/latest/gpus/gpuoverview.html
 
+- Start a VSCode Session: https://github.com/SlangLab-NU/links/wiki/Cluster:-Running--and-Debugging-withVSCode
+
 # Introduction to ML
 
 - Introuction to ML: https://d2l.ai/chapter_introduction/index.html
