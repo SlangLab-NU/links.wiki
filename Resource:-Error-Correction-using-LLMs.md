@@ -25,3 +25,10 @@
 - https://github.com/Srijith-rkr/Whispering-LLaMA
 
 ![image](https://github.com/user-attachments/assets/c4ed8971-0f9b-4c9d-9c3f-7497145eb805)
+
+# SLAM-LLM
+- Speech, Language, Audio, Music Processing with Large Language Model
+
+- SLAM-LLM Code: https://github.com/X-LANCE/SLAM-LLM
+
+- MooER-LLM: https://github.com/MooreThreads/MooER
