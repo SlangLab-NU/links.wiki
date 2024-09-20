@@ -10,6 +10,14 @@
 
 - Start a VSCode Session: https://github.com/SlangLab-NU/links/wiki/Cluster:-Running--and-Debugging-withVSCode
 
+# Introduction to ML
+
+- Introduction to LLM: https://developers.google.com/machine-learning/resources/intro-llms
+
+- Introduction to Multimodal: https://huyenchip.com/2023/10/10/multimodal.html
+
+- Multimodal Review: https://docs.google.com/spreadsheets/d/11ZsDS6i9J14WxieWfXjsVZZXJG0yx1mdpKnJpD3MfyQ/edit?gid=0#gid=0
+
 # Hypo2Trans
 - Hypo2Trans Paper: https://arxiv.org/pdf/2309.15701
 
