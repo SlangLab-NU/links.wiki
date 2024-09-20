@@ -19,6 +19,11 @@
 
 - Dataset Generation on Custom Dataset: https://github.com/Hypotheses-Paradise/Hypo2Trans/tree/main/generate_data
 
+# Text Based Error Correction:
+
+- Introdution to LLM: https://gist.github.com/rain-1/eebd5e5eb2784feecf450324e3341c8d
+
+- Efficient Fine-Tuning with LoRA: https://www.google.com/search?q=Lora+finetuning
 
 # Whispering Llama
 - N Best List is used for LLM correction
