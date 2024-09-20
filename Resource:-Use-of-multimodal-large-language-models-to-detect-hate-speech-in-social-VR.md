@@ -12,10 +12,14 @@
 
 - Introuction to ML: https://d2l.ai/chapter_introduction/index.html
 
-- Introduction to multimodal: https://huyenchip.com/2023/10/10/multimodal.html
+- Introduction to LLM: https://developers.google.com/machine-learning/resources/intro-llms
+
+- Introduction to Multimodal: https://huyenchip.com/2023/10/10/multimodal.html
 
 # VRChat
-- Resource Links for VRChat Repo: https://docs.google.com/document/d/1k1yNKU6u1bAe2Az9OJ5zlfgjlV3mnKU0ARBdX0dHdO8/edit#heading=h.ytgpylfl8lx1
+- VRChat Paper: https://web.archive.org/web/20240531232445id_/https://dl.acm.org/doi/pdf/10.1145/3613905.3651026
+
+- Resource Links for VRChat: https://docs.google.com/document/d/1k1yNKU6u1bAe2Az9OJ5zlfgjlV3mnKU0ARBdX0dHdO8/edit#heading=h.ytgpylfl8lx1
 
 - VRChat Github: https://github.com/hongyuwan/NEU-LLM-Avartars
 
@@ -27,3 +31,4 @@
 - SLAM-LLM Code: https://github.com/X-LANCE/SLAM-LLM
 
 - MooER-LLM: https://github.com/MooreThreads/MooER
+![image](https://github.com/user-attachments/assets/8bb02665-4984-44eb-9eed-218c2c6af6d8)
