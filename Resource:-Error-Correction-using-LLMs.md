@@ -22,6 +22,8 @@
 # Whispering Llama
 - N Best List is used for LLM correction
 
+- Exploration of Phoneme information of Input audio and its effect of error correction
+
 - https://github.com/Srijith-rkr/Whispering-LLaMA
 
 ![image](https://github.com/user-attachments/assets/c4ed8971-0f9b-4c9d-9c3f-7497145eb805)
