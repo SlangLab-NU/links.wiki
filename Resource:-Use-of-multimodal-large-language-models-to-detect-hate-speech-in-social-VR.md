@@ -16,6 +16,8 @@
 
 - Introduction to Multimodal: https://huyenchip.com/2023/10/10/multimodal.html
 
+- Multimodal Review: https://docs.google.com/spreadsheets/d/11ZsDS6i9J14WxieWfXjsVZZXJG0yx1mdpKnJpD3MfyQ/edit?gid=0#gid=0
+
 # VRChat
 - VRChat Paper: https://web.archive.org/web/20240531232445id_/https://dl.acm.org/doi/pdf/10.1145/3613905.3651026
 
