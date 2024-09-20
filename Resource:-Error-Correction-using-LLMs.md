@@ -21,7 +21,11 @@
 
 # Text Based Error Correction:
 
-- Introdution to LLM: https://gist.github.com/rain-1/eebd5e5eb2784feecf450324e3341c8d
+- Introuction to ML: https://d2l.ai/chapter_introduction/index.html
+
+- Introduction to LLM: https://developers.google.com/machine-learning/resources/intro-llms
+
+- Introduction to Multimodal: https://huyenchip.com/2023/10/10/multimodal.html
 
 - Efficient Fine-Tuning with LoRA: https://www.google.com/search?q=Lora+finetuning
 
