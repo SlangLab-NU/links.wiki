@@ -34,7 +34,9 @@ https://addons.mozilla.org/en-CA/firefox/addon/simple-mass-downloader/
 
 ![image](https://github.com/user-attachments/assets/0fe8ad37-bfdb-4325-b13a-f88073d38192)
 
+# finetune whisper
 
+- https://huggingface.co/blog/fine-tune-whisper finetune whisper on custom dataset
 
 
 
