@@ -42,6 +42,10 @@
 - After data generation run: https://github.com/Hypotheses-Paradise/Hypo2Trans/tree/main/H2T-LoRA to get inference result
 
 
+# Prompt Optimization
+
+https://hackmd.io/DrMbvBfeQMawlNe06g5skg 
+
 ---
 Below are optional
  
