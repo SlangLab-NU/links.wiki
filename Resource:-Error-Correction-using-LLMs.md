@@ -47,7 +47,7 @@ their prompts to achieve better performance using human-defined evaluation metri
 
 - For our project, we hope to examine whether prompt optimizers such as DSPy/TextGrad/Evoprompt can improve LLM performance on ASR N Best list error correction.
 
-- - Chatgpt API is needed (I think)
+- Chatgpt API is needed (I think)
 
 ## EvoPrompt 
 - https://github.com/beeevita/EvoPrompt
