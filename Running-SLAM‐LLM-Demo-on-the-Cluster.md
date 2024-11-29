@@ -5,6 +5,9 @@ To start the session and run the SLAM-LLM script with the given configuration, f
 
 `cd /work/van-speech-nlp/jindaznb/jslpnb/mllm_experiments/slam-llm`
 
+(To ensure we avoid conflicting changes, please consider making a copy of the repository or cloning it from the Github source:
+[SLAM-LLM GitHub Repository](https://github.com/SlangLab-NU/SLAM-LLM/) and change the path variables accordingly.)
+
 - Go to the scripts folder for ASR:
 
 `cd examples/asr_librispeech/scripts/`
