@@ -19,10 +19,12 @@ To start the session and run the SLAM-LLM script with the given configuration, f
 
 ![image](https://github.com/user-attachments/assets/8e534407-77b7-429b-80e4-db89d4f55eb3)
 
-(There is no extra configuration required, as the script will automatically load the environment)
+(There is no extra steps required, as the script will automatically load the environment)
+
+---
 
 
-- Change LLM and speech encoder model configurations in `slam_run.sh`
+- To change LLM and speech encoder model configurations, see details in `slam_run.sh`
 ```
 Options:
   -t, --task                Specify the task flag (e.g., 'train', 'test', 'all').
