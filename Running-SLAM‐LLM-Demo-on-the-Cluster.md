@@ -15,7 +15,7 @@ To start the session and run the SLAM-LLM script with the given configuration, f
 
 - Run the SLAM-LLM script by executing the `slam_run.sh` script with the appropriate flags, an example as below. (e.g. For training, set `--task` as training, for inference, set `--task` as test)
 
-`./slam_run.sh` in a cluster GPU environment or `sbatch slam_run.sh`
+Run `./slam_run.sh` in a cluster GPU environment or `sbatch slam_run.sh`
 
 ![image](https://github.com/user-attachments/assets/8e534407-77b7-429b-80e4-db89d4f55eb3)
 
