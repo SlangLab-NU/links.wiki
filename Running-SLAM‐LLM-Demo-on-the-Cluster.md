@@ -10,7 +10,9 @@ To start the session and run the SLAM-LLM script with the given configuration, f
 `cd examples/asr_librispeech/scripts/`
 
 - Run the SLAM-LLM script by executing the `slam_run.sh` script with the appropriate flags, an example as below
+
 `./slam_run.sh`
+
 ![image](https://github.com/user-attachments/assets/8e534407-77b7-429b-80e4-db89d4f55eb3)
 
 (There is no extra configuration required, as the script will automatically load the environment)
