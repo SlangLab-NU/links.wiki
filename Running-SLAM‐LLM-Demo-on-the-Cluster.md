@@ -13,7 +13,7 @@ To start the session and run the SLAM-LLM script with the given configuration, f
 `cd examples/asr_librispeech/scripts/`
 
 
-- Run the SLAM-LLM script by executing the `slam_run.sh` script with the appropriate flags, an example as below. (e.g. For training, set `--task` as training, for inference, set `--task` as test)
+- Run the SLAM-LLM script by executing the `slam_run.sh` script with the appropriate flags, an example as below. (e.g. For training, set `--task` as `train`, for inference, set `--task` as `test`)
 
 Run `./slam_run.sh` in a cluster GPU environment or `sbatch slam_run.sh`
 
