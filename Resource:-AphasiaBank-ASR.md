@@ -34,9 +34,12 @@ https://addons.mozilla.org/en-CA/firefox/addon/simple-mass-downloader/
 
 ![image](https://github.com/user-attachments/assets/0fe8ad37-bfdb-4325-b13a-f88073d38192)
 
-# finetune whisper
+# Finetune Whisper
 
 - https://huggingface.co/blog/fine-tune-whisper finetune whisper on custom dataset
 
+
+# Data Preprocess
+- https://github.com/Liting-Zhou/Aphasic_speech_recognition
 
 
