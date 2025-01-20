@@ -42,4 +42,6 @@ https://addons.mozilla.org/en-CA/firefox/addon/simple-mass-downloader/
 # Data Preprocess
 - https://github.com/Liting-Zhou/Aphasic_speech_recognition
 
+- Before its processed, the files is mp4 and cht file, after its wav and csv.
+
 
