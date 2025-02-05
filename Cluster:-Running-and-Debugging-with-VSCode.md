@@ -23,7 +23,7 @@ Note: One known drawback is that you’ll need to manually reopen files each tim
 
 ![image](https://github.com/user-attachments/assets/78c62141-e73d-46d7-bcdb-9f4179d168e1)
 
-- In the opened session, select vscode 1.80.2(newest version might have GPU error sometimes can't detection GPU). Enter a random password, e.g. 1. Choose GPU partition if needed, choose a working GPU (e.g. t4) with 16GB VRAM.
+- In the opened session, select vscode 1.80.2(newest version might have GPU error sometimes can't detect GPU). Enter a random password, e.g. 1. Choose GPU partition if needed, choose a working GPU (e.g. t4) with 16GB VRAM.
 An example setup in below.
 
 ![image](https://github.com/user-attachments/assets/985ba014-e839-4896-b722-acbf0d71abcc)
