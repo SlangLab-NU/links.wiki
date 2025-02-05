@@ -10,6 +10,7 @@ https://d2l.ai/chapter_natural-language-processing-applications/index.html
   - API key will be shared privately, with daily usage limit
   - Available Models: 
 ![image](https://github.com/user-attachments/assets/50938dc0-8df3-4ae6-b3e8-01e8879719e4)
+  - Example Usage: https://colab.research.google.com/drive/10EVb96_2pxhGAN6apEhxu5sf7c68q8CX
 
 - Fleek: https://fleek.xyz/docs/ 
 - Railway: https://railway.com/
