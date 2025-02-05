@@ -1,0 +1,12 @@
+- Venice API: https://docs.venice.ai/api-reference/api-spec 
+  - API key will be shared privately, with daily usage limit
+  - Available Models: 
+![image](https://github.com/user-attachments/assets/50938dc0-8df3-4ae6-b3e8-01e8879719e4)
+
+
+- Fleek: https://fleek.xyz/docs/
+
+  
+- What framework use to build a rag system: 
+  - My recommendation is llama index: https://docs.llamaindex.ai/en/stable/understanding/rag/
+  - Example code: https://github.com/NS027/CS7980_Capstone_RBCMuseum/blob/main/code_file/raw_model_comparison_35turbo.py
