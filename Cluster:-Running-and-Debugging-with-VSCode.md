@@ -91,3 +91,25 @@ python -m debugpy --listen 5678 --wait-for-client finetune_asr.py \
 - A debugger will be attached to your current running code
 
 ![image](https://github.com/user-attachments/assets/da94398f-5386-4e40-aa6c-819cbd7c2892)
+
+
+# Difference between Discovery and Explorer
+- Discovery can use multiple GPUs, Explorer only have H200 for larger tasks (seometimes hard to get)
+- on discovery /work/van-speech-nlp is used, on explorer its /projects/van-speech-nlp
+
+
+
+# Use VSCode to remote SSH into Cluster
+
+- Guide: https://code.visualstudio.com/docs/remote/ssh-tutorial
+
+- Required Plugin: Remote SSH VSCode
+
+- Enter your ssh command, e.g. ssh USER_NAME@login.discovery.neu.edu
+
+- Once logged in, choose the folder location you want to open: e.g. /work/van-speech-nlp/
+
+- You will be on login node, to  request a compute node
+`
+srun --partition=short --nodes 1 --ntasks 10 --cpus-per-task 2 --pty --mem=40G --time=24:00:00 /bin/bash
+`
