@@ -15,7 +15,13 @@ On Cluster:
 UPDATE FOR UASPEECH
 1) Setup the srun
 
+V100
+
 ```srun --constraint=ib --partition=gpu --nodes=1 --gres=gpu:v100-sxm2 --mem=15G --cpus-per-task=8 --time=08:00:00 --pty /bin/bash```
+
+H200
+
+```srun --partition=gpu --nodes=1 --pty --gres=gpu:h200:1 --ntasks=1 --mem=15GB --time=08:00:00 /bin/bash```
 
 2) Load singularity version 3.10.3
 
