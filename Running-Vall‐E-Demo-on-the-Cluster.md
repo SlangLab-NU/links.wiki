@@ -1,3 +1,16 @@
+Build Container Image:
+
+In dir of Dockerfile:
+```podman build -t <container_name>:latest .```
+
+```podman tag <container_name>:latest <docker.io username>/<container_name>:latest```
+
+```podman push <docker.io username>/<container_name>:latest```
+
+On Cluster:
+
+```apptainer build <container_name>.sif docker://<docker.io username>/<container_name>:latest```
+
 UPDATE FOR UASPEECH
 1) Setup the srun
 
