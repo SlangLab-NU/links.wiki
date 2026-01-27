@@ -23,17 +23,21 @@ H200
 
 ```srun --partition=gpu --nodes=1 --pty --gres=gpu:h200:1 --ntasks=1 --mem=15GB --time=08:00:00 /bin/bash```
 
-2) Load singularity version 3.10.3
+2) Run venv
 
-```module load singularity/3.10.3```
+```
+source .venv/bin/activate
+```
 
-3) Load singularity image
+**If you are using discovery cluster**
 
-```singularity_image=/work/van-speech-nlp/valle_container/valle.3.sif```
+```
+cd /scratch/<you_dir>/Valle
+```
 
-4) Bind container to new VallE working dir (cleanenv can be added if pathing errors occur)
-
-```singularity run --nv  --bind /work/van-speech-nlp/vallE/VallE:/workspace/vall-e  --cleanenv $singularity_image /bin/bash```
+```
+bash run_interactive_shell.sh
+```
 
 5) Change directory
 
